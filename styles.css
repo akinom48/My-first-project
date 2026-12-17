@@ -1,0 +1,13 @@
+body{
+  background-color: lightcoral;
+}
+marquee{
+  color:yellow;
+  border-style:dashed;
+  text-align:center;
+  background-color: black;
+  font-family: "lucida calligraphy";
+}
+h3{
+  border-style: double;
+}
